@@ -1,0 +1,2 @@
+上传手语图片,预测结果,timestamp
+.gradio\flagged\上传手语图片\0939323d1dd3bbf5ad9e\83432cd233f4387706361c2060e44e80.png,"{""label"": ""P"", ""confidences"": [{""label"": ""P"", ""confidence"": 0.9649547338485718}, {""label"": ""H"", ""confidence"": 0.023402266204357147}, {""label"": ""L"", ""confidence"": 0.004530665930360556}]}",2025-10-27 22:04:42.456965
